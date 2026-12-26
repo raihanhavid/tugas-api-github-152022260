@@ -37,7 +37,7 @@ Program ini terdiri dari dua bagian. `app.py` adalah REST API sederhana dengan F
 ## Screenshot
 
 ### Hasil API di browser
-![Hasil API di browser](screenshot_browser.png)
+![Hasil API di browser](OutputApp.png)
 
 ### Hasil client.py di terminal
-![Hasil client.py](screenshot_client.png)
+![Hasil client.py](OutputClient.png) (OutputClient2.png) (OutputClient3.png)
