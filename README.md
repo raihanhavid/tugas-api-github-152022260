@@ -40,4 +40,4 @@ Program ini terdiri dari dua bagian. `app.py` adalah REST API sederhana dengan F
 ![Hasil API di browser](OutputApp.png)
 
 ### Hasil client.py di terminal
-![Hasil client.py](OutputClient.png) (OutputClient2.png) (OutputClient3.png)
+![Hasil client.py](OutputClient.png) 
