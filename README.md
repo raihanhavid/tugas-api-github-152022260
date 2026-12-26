@@ -1,7 +1,7 @@
 # Tugas Praktikum: API, Git, dan GitHub
 
-- **Nama:** NAMA_ANDA
-- **NIM:** NIM_ANDA
+- **Nama:** Muhammad Raihan Havid
+- **NIM:** 152022260
 
 ## Deskripsi
 Program ini terdiri dari dua bagian. `app.py` adalah REST API sederhana dengan Flask untuk mengelola data mahasiswa. Data disimpan di list Python dan dikirim dalam format JSON. `client.py` adalah program terminal yang memanggil API tersebut menggunakan `requests` untuk menampilkan, mencari, menambah, dan menghapus data mahasiswa.
